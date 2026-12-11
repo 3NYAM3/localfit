@@ -1,6 +1,7 @@
 package com.localfit.domain.hospital.entity;
 
 import com.localfit.domain.region.entity.Region;
+import com.localfit.global.common.BaseEntity;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Builder;
@@ -15,7 +16,7 @@ import lombok.NoArgsConstructor;
 @Getter
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
 @Table(name = "hospital")
-public class Hospital {
+public class Hospital extends BaseEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
